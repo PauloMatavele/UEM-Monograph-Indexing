@@ -1,0 +1,9 @@
+torch
+sentence-transformers
+elasticsearch
+faiss-cpu
+reflex
+numpy
+transformers
+pypdf2
+huggingface-hub
